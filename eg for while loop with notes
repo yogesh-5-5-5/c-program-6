@@ -1,0 +1,130 @@
+// eg for while
+#include <stdio.h>
+
+int main() {
+    
+    int i=1; //...initialisation...
+    while (i<=100 ) { //...condition...
+        
+        printf("%d \n", i);
+        i++; //updation
+    }
+    
+ 
+    return 0;
+} 
+/*While Loop in C — Mini Notes (A to Z)
+
+A) Definition
+
+A while loop repeatedly executes a block of code as long as the condition is true.
+
+--------------------------------------------------------------------
+
+B) Syntax
+
+while (condition) {
+    //statements..
+}
+
+--------------------------------------------------------------------
+
+C) Flow
+
+Check condition → if true, execute block.
+
+After block, go back and re-check condition.
+
+Stop when condition becomes false.
+
+-------------------------------------------------------------------
+
+D) Type
+
+Entry-controlled loop (condition checked before executing).
+
+------------------------------------------------------------------
+
+
+E) Condition
+
+Must result in true(≠0) or false(0).
+
+Infinite loop if condition never becomes false.
+
+
+------------------------------------------------------------------
+
+
+F) Initialization
+
+Always initialize variables before loop to avoid garbage values.
+
+-------------------------------------------------------------------
+
+
+G) Update
+
+Change loop variable inside the loop to avoid infinite loop.
+
+
+------------------------------------------------------------------
+
+
+H) Example
+
+int i = 1;
+while (i <= 5) {
+    printf("%d ", i);
+    i++;
+}
+
+
+👉 Output: 1 2 3 4 5
+
+------------------------------------------------------------------
+
+
+I) Infinite Loop Example
+
+while(1) {
+    // runs forever
+}
+
+------------------------------------------------------------------
+
+
+J) Valid/Invalid Conditions
+✅ while(i < 10)
+✅ while(x != 0)
+❌ while(x = 10) (assignment instead of comparison)
+
+------------------------------------------------------------------
+
+K) Nesting
+
+You can put a while inside another while or inside for.
+
+------------------------------------------------------------------
+
+L) Comparison with for loop
+
+Use while when number of iterations unknown.
+
+Use for when iterations are known.
+
+------------------------------------------------------------------
+
+
+M) Break & Continue
+
+break; → exits the loop immediately.
+
+continue; → skips current iteration, goes to condition check.
+
+------------------------------------------------------------------
+
+
+ One-liner memory trick:
+
+“While = Entry-check loop, runs till condition true, best for unknown iterations.”*/
